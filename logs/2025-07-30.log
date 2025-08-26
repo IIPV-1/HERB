@@ -1,0 +1,35 @@
+[2025-07-30 19:22:21] [ERROR] Error cargando comandos:
+[2025-07-30 19:23:34] [ERROR] Error cargando ban.js:
+[2025-07-30 19:23:34] [ERROR] Error cargando listbans.js:
+[2025-07-30 19:23:34] [ERROR] Error cargando unban.js:
+[2025-07-30 19:23:34] [SUCCESS] ✅ Comandos cargados: id, info, ping
+[2025-07-30 19:23:54] [ERROR] Error cargando ban.js:
+[2025-07-30 19:23:54] [ERROR] Error cargando listbans.js:
+[2025-07-30 19:23:54] [ERROR] Error cargando unban.js:
+[2025-07-30 19:23:54] [SUCCESS] ✅ Comandos cargados: id, info, ping
+[2025-07-30 19:29:27] [ERROR] Error al cargar ban.js:
+[2025-07-30 19:29:27] [ERROR] Error al cargar listbans.js:
+[2025-07-30 19:29:27] [ERROR] Error al cargar unban.js:
+[2025-07-30 19:29:27] [SUCCESS] Comandos cargados (3): id, info, ping | Tiempo: 20ms
+[2025-07-30 19:29:42] [ERROR] Error en comando ping: Cannot read properties of undefined (reading 'sendMessage')
+[2025-07-30 19:30:18] [ERROR] Error al cargar ban.js:
+[2025-07-30 19:30:18] [ERROR] Error al cargar listbans.js:
+[2025-07-30 19:30:18] [ERROR] Error al cargar unban.js:
+[2025-07-30 19:30:18] [SUCCESS] Comandos cargados (3): id, info, ping | Tiempo: 19ms
+[2025-07-30 19:30:24] [ERROR] Error en comando ping: Cannot read properties of undefined (reading 'sendMessage')
+[2025-07-30 19:32:03] [ERROR] ❌ Error cargando ban.js:
+[2025-07-30 19:32:03] [ERROR] ❌ Error cargando listbans.js:
+[2025-07-30 19:32:03] [ERROR] ❌ Error cargando unban.js:
+[2025-07-30 19:32:03] [SUCCESS] Comandos cargados: 3
+[2025-07-30 19:33:00] [ERROR] ❌ Error cargando ban.js:
+[2025-07-30 19:33:00] [ERROR] ❌ Error cargando listbans.js:
+[2025-07-30 19:33:00] [ERROR] ❌ Error cargando unban.js:
+[2025-07-30 19:33:01] [SUCCESS] Comandos cargados: 3
+[2025-07-30 19:35:47] [ERROR] Error al cargar ban.js:
+[2025-07-30 19:35:47] [ERROR] Error al cargar listbans.js:
+[2025-07-30 19:35:47] [ERROR] Error al cargar unban.js:
+[2025-07-30 19:35:47] [SUCCESS] Sistema de comandos listo (3 comandos)
+[2025-07-30 19:35:47] [INFO] Tiempo de carga: 20ms
+[2025-07-30 19:36:07] [WARN] Intento de comando sin conexión activa
+[2025-07-30 19:36:07] [WARN] Intento de comando sin conexión activa
+[2025-07-30 19:36:29] [WARN] Intento de comando sin conexión activa
